@@ -1,0 +1,141 @@
+{
+  "heading": "Pythagoras Theorem",
+  "topics": [
+    {
+      "heading": "Pythagoras Theorem",
+      "questions": [
+  {
+    "questionNo": 1,
+    "question": ["The Pythagorean Theorem is applicable only in:"],
+    "options": [
+      { "text": "Acute-angled triangles." },
+      { "text": "Obtuse-angled triangles." },
+      { "text": "Right-angled triangles." },
+      { "text": "All triangles." }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 2,
+    "question": ["In a triangle, if the sides are 5 cm, 12 cm, and 13 cm, the triangle is:"],
+    "options": [
+      { "text": "Scalene" },
+      { "text": "Isosceles" },
+      { "text": "Equilateral" },
+      { "text": "Right-angled" }
+    ],
+    "answer": 3
+  },
+  {
+    "questionNo": 3,
+    "question": ["If one side of a right triangle is 6 cm, another side is 8 cm, then the hypotenuse is ______ cm"],
+    "input": [""],
+    "answer": ["10"],
+    "image": "./assests/images/question/7.png"
+  },
+  {
+    "questionNo": 4,
+    "question": ["In a right triangle, the hypotenuse is 13 cm and one side is 5 cm. The other side is ______ cm"],
+    "input": [""],
+    "answer": ["12"],
+    "image": "./assests/images/question/8.png"
+  },
+
+  {
+    "questionNo": 5,
+    "question": ["Which of the following triplets is a Pythagorean triple?"],
+    "options": [
+      { "text": "3, 4, 5" },
+      { "text": "5, 12, 15" },
+      { "text": "7, 8, 10" },
+      { "text": "6, 7, 9" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 6,
+    "question": ["If a right triangle has legs 60 cm and 80 cm, the hypotenuse is ______ cm"],
+    "input": [""],
+    "answer": ["100"],
+    "image": "./assests/images/question/9.png"
+  },
+  {
+    "questionNo": 7,
+    "question": ["In triangle ABC, AC = 10 cm, BC = 24 cm, AB = 26 cm. Which angle is the right angle?"],
+    "options": [
+      { "text": "∠A" },
+      { "text": "∠B" },
+      { "text": "∠C" },
+      { "text": "None" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 8,
+    "question": ["What is the length of the diagonal of a rectangle with sides 5 cm and 12 cm?<br>Lenght of diagonal =  ______ cm"],
+    "input": [""],
+    "answer": ["15"],
+    "image": "./assests/images/question/10.png"
+  },
+  {
+    "questionNo": 9,
+    "question": ["In triangle ABC, AB = 5 cm, BC = 12 cm, and AC = 13 cm. Which side is the hypotenuse?"],
+    "options": [
+      { "text": "AB" },
+      { "text": "BC" },
+      { "text": "AC" },
+      { "text": "Can’t tell" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 10,
+    "question": ["A ladder 15 m long leans against a wall. If the foot is 12 m away from the wall, how high does the ladder reach?<br>Height of ladder = ______ m"],
+    "input": [""],
+    "answer": ["9"]
+  },
+  {
+    "questionNo": 11,
+    "question": ["A person walks 300 m east and then 400 m north. How far is the person from the starting point?<br>Distance from starting point = ______ m"],
+    "input": [""],
+    "answer": ["500"]
+  },
+  {
+    "questionNo": 12,
+    "question": ["A rectangular field is 80 m long and 60 m wide. What is the length of its diagonal?<br>Length of the diagonal is ______ m"],
+    "input": [""],
+    "answer": ["100"]
+  },
+  {
+    "questionNo": 13,
+    "question": ["A gardener wants to walk diagonally across a rectangular garden that is 18 meters long and 24 meters wide. How far would he walk?<br>Diagonal length = ______ m"],
+    "input": [""],
+    "answer": ["30"]
+  },
+  {
+    "questionNo": 14,
+    "question": ["A boy climbs 4 meters up a tree using a rope that is tied 3 meters away from the base of the tree. How long is the rope?<br>Length of the rope = ______ m"],
+    "input": [""],
+    "answer": ["5"]
+  },
+  {
+    "questionNo": 15,
+    "question": ["A road rises 5 meters over a horizontal distance of 12 meters. What is the length of the sloped road?<br>The length of the sloped road = ______ m"],
+    "input": [""],
+    "answer": ["13"]
+  },
+  {
+    "questionNo": 16,
+    "question": ["Find the value of x in the following right angle triangle.<br> Value of x = ______ cm"],
+    "input": [""],
+    "answer": ["50"],
+    "image": "./assests/images/question/11.png"
+  }
+]
+
+
+
+
+    }
+  ]
+}
